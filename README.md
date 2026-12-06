@@ -7,4 +7,4 @@
 > - Issues, pull requests, discussions and stars: https://github.com/razzant/ouroboros
 > - Website: https://ouroboros-agent.ai/
 
-This repository was the first public home of Ouroboros (the Google Colab version) and later a mirror of the official repository. After each stable release these branches are refreshed automatically: `main`, `ouroboros`, `ouroboros-stable`. They hold Ouroboros v7.13.2 (official commit 44fa42539); other branches are historical.
+This repository was the first public home of Ouroboros (the Google Colab version) and later a mirror of the official repository. After each stable release these branches are refreshed automatically: `main`, `ouroboros`, `ouroboros-stable`. They hold Ouroboros v7.13.3 (official commit 01bf36b2f); other branches are historical.
